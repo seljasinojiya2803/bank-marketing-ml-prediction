@@ -38,20 +38,23 @@ This project predicts whether a bank client will subscribe to a term deposit bas
 ```
 bank_ml_project/
 │
-├── bank.csv                          # Dataset
-├── Bank_Marketing_ML_Project.ipynb   # Main Jupyter notebook (Tasks 1-6)
-├── app.py                            # Flask application (Tasks 7-9)
-├── requirements.txt                  # Python dependencies
-├── Procfile                          # Deployment configuration (Task 10)
-├── best_model.pkl                    # Trained model (generated)
-├── scaler.pkl                        # Feature scaler (generated)
-├── feature_names.pkl                 # Feature names (generated)
+├── bank.csv                          
+├── Bank_Marketing_ML_Project.ipynb   
+├── app.py                            
+├── requirements.txt                  
+├── Procfile                          
+├── vercel.json                       
+├── best_model.pkl                    
+├── scaler.pkl                        
+├── feature_names.pkl                 
 │
 ├── templates/
-│   ├── index.html                    # Input form (Task 8)
-│   └── result.html                   # Prediction result page
+│   ├── home.html                     
+│   ├── about.html                    
+│   ├── predict.html                  
+│   └── result.html                   
 │
-└── README.md                         # This file
+└── README.md                         
 ```
 
 ## 📝 Tasks Completed
@@ -90,9 +93,10 @@ bank_ml_project/
 - Metrics heatmap
 
 ### Task 7-8: Flask Project & Frontend
-- Flask web application
-- Bootstrap-based responsive UI
-- Form for client data input
+- Flask web application with multiple pages
+- Modern dark/light theme with toggle
+- Responsive UI with gradient animations
+- Home, About, Predict, and Result pages
 
 ### Task 9: Backend
 - Model prediction API
@@ -100,8 +104,9 @@ bank_ml_project/
 - JSON API endpoint
 
 ### Task 10: Deployment Ready
+- vercel.json for Vercel deployment
 - Procfile for Heroku/Railway deployment
-- Requirements.txt for dependencies
+- requirements.txt for dependencies
 
 ## 🚀 How to Run
 
@@ -126,24 +131,25 @@ Navigate to: `http://localhost:5000`
 
 ## 🌐 Deployment (Task 10)
 
-### Option 1: Heroku
+### Option 1: Vercel (Recommended)
+1. Push code to GitHub
+2. Go to [vercel.com](https://vercel.com) and sign in with GitHub
+3. Import the repository
+4. Deploy automatically
+
+### Option 2: Heroku
 ```bash
-# Login to Heroku
 heroku login
-
-# Create app
 heroku create bank-marketing-ml
-
-# Deploy
 git push heroku main
 ```
 
-### Option 2: Railway
+### Option 3: Railway
 1. Connect GitHub repository to Railway
 2. Railway auto-detects Procfile
 3. Deploy automatically
 
-### Option 3: Render
+### Option 4: Render
 1. Create new Web Service on Render
 2. Connect GitHub repository
 3. Set build command: `pip install -r requirements.txt`
@@ -151,13 +157,13 @@ git push heroku main
 
 ## 📈 Results Summary
 
-| Model | Accuracy | F1-Score | ROC-AUC |
-|-------|----------|----------|---------|
-| Logistic Regression | ~89% | ~0.45 | ~0.89 |
-| Decision Tree | ~88% | ~0.46 | ~0.75 |
-| Random Forest | ~90% | ~0.50 | ~0.91 |
-| Gradient Boosting | ~90% | ~0.51 | ~0.92 |
-| **Tuned Random Forest** | **~91%** | **~0.52** | **~0.92** |
+| Model | Accuracy | ROC-AUC |
+|-------|----------|---------|
+| Logistic Regression | 89.0% | 0.89 |
+| Decision Tree | 87.8% | 0.75 |
+| Random Forest | 89.3% | 0.90 |
+| Gradient Boosting | 89.6% | 0.92 |
+| **Tuned Random Forest** | **89.5%** | **0.89** |
 
 ## 🔑 Key Insights
 1. **Duration** is the most important feature - longer calls lead to higher conversion
@@ -167,7 +173,7 @@ git push heroku main
 5. Dataset is **imbalanced** (~88% negative class)
 
 ## 👨‍💻 Author
-AI/ML Course Project - Bank Marketing Campaign Prediction System
+Darshan University - AI/ML Course Project
 
 ## 📄 License
 This project is for educational purposes.
